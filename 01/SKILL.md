@@ -158,3 +158,8 @@ python3 "$SKILL_DIR/scripts/build_result_json.py" \
 - `references/journal_export_presets.json`: Nature/Science/Cell/IEEE/Academic_CJK print column widths, font minimums, colorblind-safe palettes, and relation styles.
 - `examples/minimal_schematic_ir.json` & `examples/minimal_edit_patch.json`: `[EXAMPLE ONLY]` synthetic minimal inputs demonstrating full workflow syntax.
  
+
+
+## 使用增益与核心创新点（对比基础 Agent）
+- **质量与效率增益**：相比基础 Agent 直接生成易出现实体遗漏、标签重叠与不可编辑位图，本 Skill 通过“先实体/关系溯源、后结构化 SVG 渲染与越界审计”减少人工返修轮次。
+- **核心创新**：可编辑分层 SVG 源文件与高清导出件双交付，支持后续逐层微调。
